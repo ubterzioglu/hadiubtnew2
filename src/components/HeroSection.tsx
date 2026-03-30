@@ -181,7 +181,7 @@ const HeroSection = () => {
             variants={itemVariants}
             className="text-4xl md:text-6xl lg:text-7xl font-bold mb-4"
           >
-            <span className="text-foreground">Uğur Terzioğlu</span>
+            <span className="text-foreground">Umut Barış Terzioğlu</span>
           </motion.h1>
 
           {/* Subtitle with Gradient */}

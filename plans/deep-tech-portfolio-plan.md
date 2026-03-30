@@ -20,7 +20,7 @@ Bu belge, "The Architectural Dark Mode" konseptine modern bir yazılım mühendi
 
 **Değişikler:**
 - [ ] HeroSection.tsx yeniden tasarlanacak
-- [ ] "Welcome" yerine: "Uğur Terzioğlu // Architecting Scalable Systems" tagline
+- [ ] "Welcome" yerine: "Umut Barış Terzioğlu // Architecting Scalable Systems" tagline
 - [ ] Arka plan: Fare duyarlı parçacık (particle) ağı animasyonu
 - [ ] CTA butonları: "Projeleri Gör" (solid) + "CV İndir" (outline)
 - [ ] Sosyal linkler: LinkedIn, GitHub (neon hover efektleri)

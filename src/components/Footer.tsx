@@ -25,7 +25,7 @@ const Footer = () => {
           transition={{ duration: 0.5 }}
           className="text-lg font-bold"
         >
-          <span className="text-gradient-cyan">Uğur Terzioğlu</span>
+          <span className="text-gradient-cyan">Umut Barış Terzioğlu</span>
         </motion.div>
 
         {/* Social Links */}
@@ -56,7 +56,7 @@ const Footer = () => {
           transition={{ duration: 0.5, delay: 0.3 }}
           className="text-center text-xs text-muted-foreground"
         >
-          © 2025 Uğur Barış Terzioğlu · All rights reserved.
+          © 2025 Umut Barış Terzioğlu · All rights reserved.
         </motion.div>
       </div>
     </footer>
