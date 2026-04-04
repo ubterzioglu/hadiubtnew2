@@ -169,13 +169,6 @@ const HeroSection = () => {
         className="relative z-10 w-full max-w-6xl mx-auto px-4 py-20"
       >
         <div className="flex flex-col items-center text-center">
-          {/* Tagline */}
-          <motion.div variants={itemVariants} className="mb-6">
-            <span className="font-mono text-sm text-primary/70 tracking-wider">
-              {"// PORTFOLIO_2025"}
-            </span>
-          </motion.div>
-
           {/* Main Title */}
           <motion.h1
             variants={itemVariants}
@@ -189,7 +182,7 @@ const HeroSection = () => {
             variants={itemVariants}
             className="text-xl md:text-2xl lg:text-3xl font-mono mb-8"
           >
-            <span className="text-gradient-cyan">Architecting Scalable Systems</span>
+            <span className="text-gradient-cyan">Software Quality Assurance Engineer</span>
             <span className="inline-block w-3 h-6 ml-1 bg-primary animate-pulse" />
           </motion.div>
 

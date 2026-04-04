@@ -1,6 +1,12 @@
 import { motion } from "framer-motion";
 import { ArrowLeft, Building2 } from "lucide-react";
 import { Link } from "react-router-dom";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 const projects = [
   {
@@ -84,37 +90,41 @@ const CorporateProjects = () => {
           </p>
         </motion.div>
 
-        {/* Projects grid */}
+        {/* Projects Accordion */}
         <motion.div
           variants={container}
           initial="hidden"
           animate="show"
-          className="grid gap-5"
+          className="bg-card border border-border/50 rounded-xl shadow-card p-2 md:p-4"
         >
-          {projects.map((project) => (
-            <motion.article
-              key={project.title}
-              variants={item}
-              className="group p-6 rounded-xl bg-card border border-border/50 hover:border-primary/25 transition-colors shadow-card"
-            >
-              <div className="flex items-start gap-4">
-                <div className="mt-1 flex-shrink-0 w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
-                  <Building2 className="w-5 h-5 text-primary" />
-                </div>
-                <div className="flex-1 min-w-0">
-                  <h2 className="text-xl font-bold text-foreground">
-                    {project.title}
-                  </h2>
-                  <span className="text-sm text-primary font-medium">
-                    {project.company}
-                  </span>
-                  <p className="text-sm text-muted-foreground mt-3 leading-relaxed">
-                    {project.desc}
-                  </p>
-                </div>
-              </div>
-            </motion.article>
-          ))}
+          <Accordion type="single" collapsible className="w-full">
+            {projects.map((project, index) => (
+              <AccordionItem key={project.title} value={`item-${index}`} className="border-b border-border/50 last:border-0">
+                <AccordionTrigger className="hover:bg-muted/50 px-4 py-4 transition-colors hover:no-underline rounded-lg data-[state=open]:bg-muted/50">
+                  <div className="flex items-center gap-4 text-left w-full pr-4">
+                    <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                      <Building2 className="w-5 h-5 text-primary" />
+                    </div>
+                    <div>
+                      <h2 className="text-xl font-bold text-foreground">
+                        {project.title}
+                      </h2>
+                      <span className="text-sm text-primary font-medium">
+                        {project.company}
+                      </span>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-4 pb-4 pt-2">
+                  <div className="md:pl-18 pl-14">
+                    <p className="text-sm text-muted-foreground leading-relaxed">
+                      {project.desc}
+                    </p>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
         </motion.div>
       </div>
     </div>
